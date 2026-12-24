@@ -46,10 +46,10 @@
         06/02/2026
 
     Author:
-        Starlight Solutions, Inc.
+        Starlight Solutions
 
     Copyright:
-        Property of Starlight Solutions, Inc.
+        Property of Starlight Solutions
 ]]
 
 local MODEL_VERSION = "Starlight Neural 1.0"
